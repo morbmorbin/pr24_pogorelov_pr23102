@@ -19,6 +19,19 @@ class CreatePasswordActivity : ComponentActivity() {
 
                 onBack = {
                     finish()
+                },
+
+                onSuccess = {
+
+                    val intent = android.content.Intent(
+                        this,
+                        CreateCardActivity::class.java
+                    )
+
+                    startActivity(intent)
+
+                    finish()
+
                 }
 
             )

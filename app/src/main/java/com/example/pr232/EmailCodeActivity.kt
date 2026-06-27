@@ -10,11 +10,28 @@ class EmailCodeActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
 
         setContent {
+
             EmailCodeScreen(
+
                 onBack = {
                     finish()
+                },
+
+                onSuccess = {
+
+                    val intent = android.content.Intent(
+                        this,
+                        CreatePasswordActivity::class.java
+                    )
+
+                    startActivity(intent)
+
+                    finish()
+
                 }
+
             )
+
         }
 
     }

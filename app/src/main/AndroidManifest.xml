@@ -21,6 +21,10 @@
             android:name=".CreatePasswordActivity"
             android:exported="false" />
 
+        <activity
+            android:name=".CreateCardActivity"
+            android:exported="false" />
+
 
         <activity
             android:name=".LoginActivity"

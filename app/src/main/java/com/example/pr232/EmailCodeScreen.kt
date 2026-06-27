@@ -23,7 +23,8 @@ import kotlinx.coroutines.delay
 
 @Composable
 fun EmailCodeScreen(
-    onBack: () -> Unit
+    onBack: () -> Unit,
+    onSuccess: () -> Unit
 ) {
 
     var code by remember {
@@ -133,7 +134,7 @@ fun EmailCodeScreen(
                                 error = false
 
 
-                                // позже здесь будет переход дальше
+                                onSuccess()
 
 
                             } else {

@@ -18,8 +18,9 @@ import androidx.compose.ui.unit.sp
 
 @Composable
 fun CreatePasswordScreen(
-    onBack: () -> Unit
-) {
+    onBack: () -> Unit,
+    onSuccess: () -> Unit
+){
 
 
     var password by remember {
@@ -34,6 +35,13 @@ fun CreatePasswordScreen(
         if(password.length < 4){
 
             password += number
+
+
+            if(password.length == 4){
+
+                onSuccess()
+
+            }
 
         }
 
@@ -61,7 +69,6 @@ fun CreatePasswordScreen(
     ){
 
 
-        // пропустить
 
         Text(
 
