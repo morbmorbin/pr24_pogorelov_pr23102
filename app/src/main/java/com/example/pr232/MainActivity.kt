@@ -41,7 +41,9 @@ class MainActivity : AppCompatActivity() {
                 R.drawable.third,
                 "Мониторинг",
                 "Наши врачи всегда наблюдают за вашим здоровьем"
-            )
+            ),
+
+
 
         )
 
